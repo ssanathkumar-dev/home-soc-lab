@@ -6,7 +6,7 @@ A self-hosted Security Operations Center (SOC) and detection engineering lab run
 
 ## Architecture Overview
 
-![Home SOC Lab Architecture Diagram](docs/architecture-diagram.png)
+![Home SOC Lab Architecture Diagram](docs/screenshots/architecture-diagram.png)
 
 | Component | Role | Status / Access |
 | :--- | :--- | :--- |

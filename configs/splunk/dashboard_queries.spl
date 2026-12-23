@@ -1,0 +1,17 @@
+﻿// Total Filtered Alerts
+source="/var/log/suricata/eve.json" event_type="alert" dest_port!=8000 NOT "SURICATA STREAM"
+| stats count
+
+// Unique Attacker IPs
+source="/var/log/suricata/eve.json" event_type="alert" dest_port!=8000 NOT "SURICATA STREAM"
+| stats dc(src_ip)
+
+// OpenCanary Hits
+source="/var/log/opencanary.log"
+| stats count
+
+// Top Triggered Signatures
+source="/var/log/suricata/eve.json" event_type="alert" dest_port!=8000 NOT "SURICATA STREAM"
+| stats count by alert.signature
+| sort - count
+| head 10

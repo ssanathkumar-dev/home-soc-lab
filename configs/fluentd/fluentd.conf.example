@@ -1,0 +1,8 @@
+﻿<match **>
+  @type splunk_hec
+  hec_host <SPLUNK_CONTAINER_IP>
+  hec_port 8088
+  hec_token <YOUR_HEC_TOKEN>
+  index main
+  insecure_ssl true
+</match>

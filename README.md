@@ -22,7 +22,7 @@ A self-hosted Security Operations Center (SOC) and detection engineering lab run
 ### Splunk Home SOC Lab Overview Dashboard
 Dark-mode Splunk Dashboard Studio view displaying filtered Suricata alerts, OpenCanary honeypot hits, KPI cards (**783** Total Filtered Alerts, **80** Unique Attacker IPs, **23** OpenCanary Hits), and top alert signatures.
 
-![Home SOC Lab Overview Dashboard](docs/screenshots/splunk-overview-dashboard.jpg)
+![Home SOC Lab Overview Dashboard](docs/screenshots/splunk-overview-dashboard.png)
 
 ### ntopng Network Traffic & Flow Visibility
 Real-time top flow talkers and host communication visibility across the lab subnet.

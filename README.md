@@ -6,6 +6,8 @@ A self-hosted Security Operations Center (SOC) and detection engineering lab run
 
 ## Architecture Overview
 
+![Home SOC Lab Architecture Diagram](docs/architecture-diagram.png)
+
 | Component | Role | Status / Access |
 | :--- | :--- | :--- |
 | **Splunk** (Docker) | SIEM, log indexing, SPL queries, and Dashboard Studio | Port `8000` (Web UI), `8088` (HEC) |
